@@ -152,3 +152,4 @@ form > button[type="submit"] + button[type="button"] {
   .Porte {
     flex-direction: column;
     gap: 8px; }
+  }
